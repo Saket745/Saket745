@@ -1,9 +1,9 @@
 {
   "contributions": {
     "current_year": {
-      "totalCommitContributions": 916,
+      "totalCommitContributions": 0,
       "totalIssueContributions": 0,
-      "totalPullRequestContributions": 450,
+      "totalPullRequestContributions": 0,
       "totalPullRequestReviewContributions": 0
     },
     "lifetime": {
@@ -12,9 +12,9 @@
       "totalPullRequestContributions": 450,
       "totalPullRequestReviewContributions": 0
     },
-    "years_counted": 3
+    "years_counted": 4
   },
-  "generated_at": "2026-12-31T21:25:14.779464+00:00",
+  "generated_at": "2027-01-01T09:37:39.265895+00:00",
   "languages": [
     {
       "bytes": 1458263,
@@ -88,8 +88,8 @@
     "total_stars": 0
   },
   "streaks": {
-    "current_streak": 2,
-    "longest_streak": 47
+    "current_streak": 0,
+    "longest_streak": 1
   },
   "trigger": {
     "event": "schedule",
